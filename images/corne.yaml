@@ -1,0 +1,133 @@
+layout: {zmk_keyboard: corne}
+layers:
+  Base: [TAB, Q, W, E, R, T, Y, U, I, O, P, BSPC, LCTRL, A, S, D, F, G, H, J, K, L, ;, RET, LSHFT, Z, X, C, V, B, N, M, ',', ., /, RSHFT, LGUI, Lower, SPACE, SPACE,
+    Raise, RALT]
+  Lower:
+  - ESC
+  - ''
+  - '7'
+  - '8'
+  - '9'
+  - PAGE UP
+  - Gui+Sft+J
+  - Ctl+Sft+TAB
+  - Ctl+TAB
+  - ''
+  - ''
+  - DELETE
+  - LCTRL
+  - ''
+  - '4'
+  - '5'
+  - '6'
+  - PAGE DOWN
+  - LEFT
+  - DOWN
+  - UP
+  - RIGHT
+  - ''
+  - RCTRL
+  - LSHFT
+  - Hyper
+  - '1'
+  - '2'
+  - '3'
+  - '0'
+  - VOL DN
+  - VOL UP
+  - ''
+  - ''
+  - Hyper
+  - Gui+LSHFT
+  - LGUI
+  - {t: Lower, type: held}
+  - SPACE
+  - Gui+Alt+SPACE
+  - Raise
+  - RALT
+  Raise:
+  - '`'
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - '&'
+  - '*'
+  - +
+  - '='
+  - '-'
+  - LCTRL
+  - ''
+  - '{'
+  - (
+  - '['
+  - ''''
+  - '"'
+  - ']'
+  - )
+  - '}'
+  - \
+  - RCTRL
+  - LSHFT
+  - Hyper
+  - ''
+  - ''
+  - ''
+  - ''
+  - _
+  - ''
+  - ''
+  - ''
+  - Hyper
+  - RSHFT
+  - LGUI
+  - Lower
+  - Ctl+SPACE
+  - SPACE
+  - {t: Raise, type: held}
+  - RALT
+  Adjust:
+  - Ctl+Sft+ESC
+  - ''
+  - F7
+  - F8
+  - F9
+  - F12
+  - Scroll ←
+  - Scroll ↓
+  - Scroll ↑
+  - Scroll →
+  - ''
+  - PrtSc
+  - ''
+  - ''
+  - F4
+  - F5
+  - F6
+  - F11
+  - Mouse ←
+  - Mouse ↓
+  - Mouse ↑
+  - Mouse →
+  - ''
+  - RCTRL
+  - ''
+  - ''
+  - F1
+  - F2
+  - F3
+  - F10
+  - L Click
+  - R Click
+  - M Click
+  - ''
+  - Hyper
+  - RSHFT
+  - LGUI
+  - {t: Lower, type: held}
+  - ''
+  - ''
+  - {t: Raise, type: held}
+  - RALT

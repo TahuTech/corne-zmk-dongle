@@ -1,5 +1,17 @@
 name: Build ZMK firmware
-on: [workflow_dispatch]
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "build.yaml"
+      - "config/**"
+      - "boards/**"
+      - ".github/workflows/build.yml"
+  pull_request:
+    paths:
+      - "build.yaml"
+      - "config/**"
+      - "boards/**"
 
 jobs:
   build:

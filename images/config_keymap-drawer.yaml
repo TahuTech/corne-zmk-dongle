@@ -1,0 +1,16 @@
+parse_config:
+  # Friendlier labels for bindings keymap-drawer can't name on its own
+  raw_binding_map:
+    "&kp LC(LS(LA(LGUI)))": Hyper
+    "&kp PRINTSCREEN": PrtSc
+    "&mmv MOVE_LEFT": Mouse ←
+    "&mmv MOVE_DOWN": Mouse ↓
+    "&mmv MOVE_UP": Mouse ↑
+    "&mmv MOVE_RIGHT": Mouse →
+    "&msc SCRL_LEFT": Scroll ←
+    "&msc SCRL_DOWN": Scroll ↓
+    "&msc SCRL_UP": Scroll ↑
+    "&msc SCRL_RIGHT": Scroll →
+    "&mkp LCLK": L Click
+    "&mkp RCLK": R Click
+    "&mkp MCLK": M Click
